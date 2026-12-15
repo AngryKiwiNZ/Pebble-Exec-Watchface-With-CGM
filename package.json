@@ -1,0 +1,16 @@
+{
+  "name": "executive-cgm",
+  "version": "0.1.0",
+  "private": true,
+  "author": "Executive CGM",
+  "keywords": ["pebble-app"],
+  "pebble": {
+    "displayName": "Executive CGM",
+    "uuid": "994ce254-52bf-4feb-a6b1-b9350a24bcaa",
+    "sdkVersion": "3",
+    "targetPlatforms": ["gabbro"],
+    "watchapp": {"watchface": true},
+    "messageKeys": {"Fixture": 1, "Theme": 2, "Weather": 3},
+    "resources": {"media":[]}
+  }
+}
