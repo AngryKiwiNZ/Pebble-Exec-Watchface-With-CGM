@@ -1,16 +1,69 @@
 {
   "name": "executive-cgm",
-  "version": "0.1.0",
+  "version": "0.3.3",
   "private": true,
   "author": "Executive CGM",
-  "keywords": ["pebble-app"],
+  "keywords": [
+    "pebble-app"
+  ],
   "pebble": {
     "displayName": "Executive CGM",
     "uuid": "994ce254-52bf-4feb-a6b1-b9350a24bcaa",
     "sdkVersion": "3",
-    "targetPlatforms": ["gabbro"],
-    "watchapp": {"watchface": true},
-    "messageKeys": {"Fixture": 1, "Theme": 2, "Weather": 3},
-    "resources": {"media":[]}
+    "enableMultiJS": true,
+    "manifestVersion": 2,
+    "targetPlatforms": [
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "messageKeys": {
+      "State": 1,
+      "Timestamp": 2,
+      "Trend": 3,
+      "Samples": 4,
+      "Sync": 5,
+      "Phone": 6,
+      "Temperature": 7,
+      "Condition": 8
+    },
+    "resources": {
+      "media": [
+        {
+          "type": "font",
+          "name": "TIME_82",
+          "file": "fonts/Rajdhani-Bold.ttf",
+          "characterRegex": "[0-9:]"
+        },
+        {
+          "type": "font",
+          "name": "VALUE_44",
+          "file": "fonts/Rajdhani-Bold.ttf",
+          "characterRegex": "[0-9.]"
+        },
+        {
+          "type": "font",
+          "name": "BODY_19",
+          "file": "fonts/Rajdhani-SemiBold.ttf",
+          "characterRegex": "[a-zA-Z0-9 ,%\u00b0/-]"
+        },
+        {
+          "type": "font",
+          "name": "SMALL_15",
+          "file": "fonts/Rajdhani-SemiBold.ttf",
+          "characterRegex": "[a-zA-Z0-9 /]"
+        }
+      ]
+    },
+    "capabilities": [
+      "health",
+      "location"
+    ],
+    "usesPermissions": [
+      "Health",
+      "Location",
+      "LocalNetwork"
+    ]
   }
 }
