@@ -6,9 +6,9 @@ Executive CGM puts the latest glucose reading, its age, a trend arrow and a thre
 
 | Day mode | Night mode |
 | :---: | :---: |
-| ![Day mode with green glucose digits and a white clock](docs/day.png) | ![Night mode with the same layout in red](docs/night.png) |
+| ![Day mode with a green BG reading and a three-hour glucose graph](docs/day.png) | ![Night mode with the same three-hour glucose graph in red](docs/night.png) |
 
-*Gabbro emulator previews with synthetic data. Each preview shows a single sample.*
+*Both emulator previews show the same 36 synthetic BG readings at five-minute intervals. The dot marks the latest reading.*
 
 > **Experimental secondary display.** Keep primary CGM alerts and dosing decisions independent. The face has no alarms or dosing logic. Check the reading age even when the digits are green.
 
