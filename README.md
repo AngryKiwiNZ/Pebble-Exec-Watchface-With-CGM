@@ -6,7 +6,7 @@ Executive CGM puts the latest glucose reading, its age, a trend arrow and a thre
 
 | Day mode | Night mode |
 | :---: | :---: |
-| ![Day mode with a green BG reading and a three-hour glucose graph](docs/day.png) | ![Night mode with the same three-hour glucose graph in red](docs/night.png) |
+| ![Day mode with a green BG reading and a three-hour glucose graph](docs/day-bg-1008.png) | ![Night mode with the same three-hour glucose graph in red](docs/night-bg-1008.png) |
 
 *Both emulator previews show 10:08 and identical values, including 36 synthetic BG readings at five-minute intervals. The dot marks the latest reading.*
 
