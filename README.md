@@ -14,7 +14,15 @@ Executive CGM puts the latest glucose reading, its age, a trend arrow and a thre
 
 ![Four daytime readings from the graph in order. Red 16.8, yellow 12.1, red 3.8 and green 6.3 mmol/L.](docs/bg-colour-examples.png)
 
-The **large daytime digits** change colour with the reading. In these snapshots, 16.8 is red, 12.1 is yellow, 3.8 is red and 6.3 is green. The graph line stays mint in day mode. Night mode keeps the entire display red.
+The **large daytime digits** change colour with the reading. In these snapshots, 16.8 is red, 12.1 is yellow, 3.8 is red and 6.3 is green. In v0.3.3 the daytime graph stays mint. Night mode keeps the entire display red.
+
+#### Enhancement preview · Colour-coded graph line
+
+![Experimental daytime graph with a red peak, yellow descent, green in-range section, red dip and green recovery](docs/bg-line-preview.png)
+
+Follow the **graph line** from left to right. The synthetic peak at **16.8 mmol/L** is red. As the reading falls, the line turns yellow at 14.0 and green at 10.0. The short red dip marks readings below 4.0, including the low of **3.8**. The line returns to green and ends at **6.3**.
+
+This emulator preview uses the experimental v0.3.4 build and the same readings as the examples above. Night mode remains entirely red.
 
 > **Experimental secondary display.** Keep primary CGM alerts and dosing decisions independent. The face has no alarms or dosing logic. Check the reading age even when the digits are green.
 
